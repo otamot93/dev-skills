@@ -140,12 +140,12 @@ source:
 depends_on: []
 ---
 
-# <简短标题>
+# V{ver} Intent：<标题>
 
-## Problem
-## Proposed outcome
-## Scope & constraints
-## Open questions
+## 1. 问题与背景
+## 2. 预期目标
+## 3. 范围与约束
+## 4. 待决问题
 ```
 
 ### 4. `spec.md`
