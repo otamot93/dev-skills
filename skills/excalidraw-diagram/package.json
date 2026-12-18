@@ -1,0 +1,14 @@
+{
+  "name": "excalidraw-diagram",
+  "version": "1.0.0",
+  "description": "将 Excalidraw v2 JSON 渲染并校验为 .excalidraw.png",
+  "main": "render-to-png.js",
+  "scripts": {
+    "test": "node test.js",
+    "verify-png": "node verify-png.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}
