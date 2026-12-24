@@ -1,28 +1,25 @@
 # dev-skills
 
-个人开发工作流与常用 AI Agent Skills 集合。
+A personal collection of development workflows and AI Agent Skills.
 
 ## Skills
 
-| 名称 | 说明 | 入口 |
-| :--- | :--- | :--- |
-| `ai-sdlc` | 面向项目的版本化开发工作流（`Intent → Spec → Plan → Build → Report`），产物统一落在 `ai-sdlc-docs/`。 | [SKILL.md](skills/ai-sdlc/SKILL.md) |
-| `excalidraw-diagram` | 生成 `.excalidraw.png` 技术图表（默认手绘风，可选 `--style=clean` 几何风），既可预览又可在 VSCode / excalidraw.com 中编辑。 | [SKILL.md](skills/excalidraw-diagram/SKILL.md) |
-| `plantuml` | 绘制 UML 流程图、时序图、类图、状态图等 PlantUML 图表，内置中文字体与常用样式配置。 | [SKILL.md](skills/plantuml/SKILL.md) |
+| Name | Description | Entry | Install |
+| :--- | :--- | :--- | :--- |
+| `ai-sdlc` | Versioned development workflow (`Intent → Spec → Plan → Build → Report`) for projects, with all artifacts under `ai-sdlc-docs/`. | [SKILL.md](skills/ai-sdlc/SKILL.md) | `npx skills add otamot93/dev-skills --skill ai-sdlc` |
+| `excalidraw-diagram` | Generates `.excalidraw.png` technical diagrams (hand-drawn style by default, `--style=clean` for geometric), previewable and editable in VSCode / excalidraw.com. | [SKILL.md](skills/excalidraw-diagram/SKILL.md) | `npx skills add otamot93/dev-skills --skill excalidraw-diagram` |
+| `plantuml` | Draws PlantUML diagrams (flowcharts, sequence, class, state diagrams, etc.) with built-in Chinese font and style configuration. | [SKILL.md](skills/plantuml/SKILL.md) | `npx skills add otamot93/dev-skills --skill plantuml` |
 
-## 使用方式
+## Installation
 
-将 `skills/<skill-name>` 目录复制或软链接到你所用 Agent 的 skills 目录即可使用。
+Install a single skill with the [`skills`](https://skills.sh) CLI:
 
-> `excalidraw-diagram` 首次使用需在 `skills/excalidraw-diagram/` 下执行 `npm install`。
-
-## 目录结构
-
-```text
-.
-├── README.md
-└── skills/
-    ├── ai-sdlc/SKILL.md
-    ├── excalidraw-diagram/        # SKILL.md + 渲染/校验脚本与测试
-    └── plantuml/SKILL.md
+```bash
+npx skills add otamot93/dev-skills --skill <skill-name>
 ```
+
+Add `-g` to install globally (available in all projects), or `-a claude-code` to target a specific agent.
+
+Alternatively, copy or symlink the `skills/<skill-name>` directory into your agent's skills directory.
+
+> `excalidraw-diagram` requires `npm install` in `skills/excalidraw-diagram/` on first use.
